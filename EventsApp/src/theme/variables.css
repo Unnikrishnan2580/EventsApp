@@ -1,0 +1,74 @@
+/* ============================================================
+   src/theme/variables.css
+   Global Ionic + custom variables for Light / Dark themes
+   ============================================================ */
+
+/* ---------- Light theme : default (applies to :root) ---------- */
+:root {
+  /* Ionic core colors */
+  --ion-color-primary:        #3880ff;
+  --ion-color-primary-rgb:    56, 128, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade:  #3171e0;
+  --ion-color-primary-tint:   #4c8dff;
+
+  --ion-color-secondary:      #3dc2ff;
+  --ion-color-tertiary:       #5260ff;
+  --ion-color-success:        #2dd36f;
+  --ion-color-warning:        #ffc409;
+  --ion-color-danger:         #eb445a;
+  --ion-color-medium:         #92949c;
+  --ion-color-light:          #f4f5f8;
+
+  /* Backgrounds & text */
+  --ion-background-color:     #ffffff;
+  --ion-text-color:           #000000;
+
+  /* Toolbar */
+  --ion-toolbar-background:   var(--ion-background-color);
+  --ion-toolbar-color:        var(--ion-text-color);
+
+  /* Optional: custom brand variable */
+  --app-accent-color:         #ff6b6b;
+}
+
+/* ---------- Dark theme : applied when .ion-palette-dark is on <html> ---------- */
+:root.ion-palette-dark {
+  /* Primary color tweaks for dark mode */
+  --ion-color-primary:        #66aaff;
+  --ion-color-primary-shade:  #5590dd;
+  --ion-color-primary-tint:   #7ab8ff;
+
+  /* General surfaces & text */
+  --ion-background-color:     #121212;
+  --ion-text-color:           #ffffff;
+
+  /* Ion components pick these up automatically */
+  --ion-toolbar-background:   #1e1e1e;
+  /* --ion-toolbar-color:        var(--ion-text-color); */
+
+  /* List / Card surfaces */
+  --ion-card-background:      #1e1e1e;
+  --ion-item-background:      var(--ion-background-color);
+
+  /* Optional: brand accent can stay the same or be adjusted */
+  --app-accent-color:         #ff8080;
+}
+
+/* Optional global toolbar padding */
+ion-toolbar {
+  --padding-top: 7.5%;
+}
+ion-toolbar .ion-title {
+  --padding-top: 7.5%;
+}
+
+/* ------------------------------------------------------------
+   Global typography tweaks (optional)
+------------------------------------------------------------ */
+html, body, ion-app, ion-content {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ion-text-color);
+  background-color: var(--ion-background-color);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "EventsApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
